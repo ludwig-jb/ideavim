@@ -1,115 +1,117 @@
-<img src="src/main/resources/META-INF/pluginIcon.svg" width="80" height="80" alt="icon" align="left"/>
+<img src="src/main/resources/META-INF/pluginIcon.svg" width="80" height="80" alt="unancha" align="left"/>
 
 IdeaVim
 ===
 
-[![Official JetBrains Project][jb-official-svg]][jb-official]
-[![Contributions welcome][contributions-welcome-svg]][contributions-welcome]
-[![Downloads][plugin-downloads-svg]][plugin-repo]
-[![Rating][plugin-rating-svg]][plugin-repo]
-[![Version][plugin-version-svg]][plugin-repo]
+[![JetBrains kikinpa rurasqan][jb-official-svg]][jb-official]
+[![Yanapakuqkunata chaskiyku][contributions-welcome-svg]][contributions-welcome]
+[![Uraykachisqakuna][plugin-downloads-svg]][plugin-repo]
+[![Chaninchay][plugin-rating-svg]][plugin-repo]
+[![Rikch'ay][plugin-version-svg]][plugin-repo]
 [![Gitter][gitter-svg]][gitter]
 [![codecov](https://codecov.io/gh/JetBrains/ideavim/branch/master/graph/badge.svg)](https://codecov.io/gh/JetBrains/ideavim)
 [![Twitter][twitter-svg]][twitter]
 
-IdeaVim is a Vim engine for JetBrains IDEs.
+IdeaVimqa JetBrains IDEkunapi Vim nisqata llamk'achinapaqmi.
 
-##### Contact maintainers:
-* [Bug tracker](https://youtrack.jetbrains.com/issues/VIM)
-* [@IdeaVim](https://twitter.com/ideavim) on Twitter
-* [Chat on gitter](https://gitter.im/JetBrains/ideavim)
-* [IdeaVim Channel](https://jb.gg/bi6zp7) on [JetBrains Server](https://discord.gg/jetbrains)
+<a id="contact-maintainers"></a>
 
-##### Resources:
+##### IdeaVimta waqaychaqkunawan rimanaykipaq
+* [Pantaykunata willanaykipaq](https://youtrack.jetbrains.com/issues/VIM)
+* Twitterpi [@IdeaVim](https://twitter.com/ideavim)
+* [Gitterpi rimay](https://gitter.im/JetBrains/ideavim)
+* [JetBrains nisqap sirwiqninpi](https://discord.gg/jetbrains) [IdeaVimpa rimanakunan](https://jb.gg/bi6zp7)
 
-* [Plugin homepage](https://lp.jetbrains.com/ideavim/)
-* [Plugin on Marketplace](https://plugins.jetbrains.com/plugin/164-ideavim)
-* [Changelog](CHANGES.md)
-* [Continuous integration builds](https://ideavim.teamcity.com/)
+##### Yanapakuq t'inkikuna
 
-#### Compatibility
+* [Yapanap qallariy p'anqan](https://lp.jetbrains.com/ideavim/)
+* [Marketplacepi yapana](https://plugins.jetbrains.com/plugin/164-ideavim)
+* [Hukchasqakuna](CHANGES.md)
+* [Sapa kuti kodiguta hukllachaspa rurasqa musuq rikch'aykuna](https://ideavim.teamcity.com/)
+
+#### Maykunapi llamk'an
 
 IntelliJ IDEA, PyCharm, GoLand, CLion, PhpStorm, WebStorm, RubyMine, DataGrip, DataSpell, Rider, Cursive,
-Android Studio, and other [JetBrains IDEs](https://www.jetbrains.com/ides/).
+Android Studio, hinallataq wak [JetBrains IDEkunapi](https://www.jetbrains.com/ides/).
 
-Setup
+Churay hinaspa allichay
 ------------
 
-- IdeaVim can be installed via `Settings | Plugins`.
-See the [detailed instructions](https://www.jetbrains.com/help/idea/managing-plugins.html#).
+- IdeaVimta churanaykipaq `Settings | Plugins` nisqaman riy.
+[Imayna churanaykita](https://www.jetbrains.com/help/idea/managing-plugins.html#) ñawiriy.
 
-- Use `Tools | Vim` in the menu to enable or disable vim.
+- Vimta llamk'achinaykipaq utaq sayachinaykipaq menúpi `Tools | Vim` nisqata akllay.
 
-- Use the `~/.ideavimrc` file as an analog of `~/.vimrc` ([learn more](#Files)). The XDG standard is supported, as well.
+- `~/.vimrc` khiputa hina `~/.ideavimrc` khiputa llamk'achiy ([aswanta yachay](#khipukuna)). XDG kamachiytapas qatiy atinki.
 
-- Shortcut conflicts can be resolved by using:
-     - On Linux & Windows: `File | Settings | Editor | Vim` & `File | Settings | Keymap`,
-     - On macOS: `Preferences | Editor | Vim` & `Preferences | Keymap`,
-     - Regular Vim mappings in the  `~/.ideavimrc` file.
+- Huk ñit'ina imaymana ruraykunaman t'inkisqa kaptinqa, kaykunawan allichay atinki.
+     - Linuxpi Windowspipas `File | Settings | Editor | Vim` hinallataq `File | Settings | Keymap`
+     - macOSpi `Preferences | Editor | Vim` hinallataq `Preferences | Keymap`
+     - `~/.ideavimrc` khipupi Vimpa sapa kuti llamk'achisqan ñit'ina t'inkiykuna
 
-Get Early Access
+Ñawpaqta malliy
 -------------------
 
-Would you like to try new features and fixes? Join the Early Access Program and
-receive EAP builds as updates!  
+¿Musuq ruraykunata, allichasqakunatapas malliyta munankichu? Early Access Program nisqaman yaykuy,
+chaymanta EAPpa musuq rikch'ayninkunata sapa musuqyachiypi chaskinaykipaq.
 
-1. Click the  IdeaVim icon <img src="src/main/resources/META-INF/pluginIcon_noBorders.svg" width="16" height="16" alt="icon"/>
-in the status bar  | `Early Access Program` | `Subscribe to EAP`
+1. Imayna kasqanta rikuchiq siq'ipi IdeaVimpa unanchanta <img src="src/main/resources/META-INF/pluginIcon_noBorders.svg" width="16" height="16" alt="unancha"/> ñit'iy.
+   Chaymanta `Early Access Program` | `Subscribe to EAP` nisqata akllay.
 
 
-Or subscribe to EAP updates manually:
+Kikiykipas kayhinata EAP musuqyachiykunata chaskinaykipaq qillqachikuwaq.
 
-1. Open `Settings | Plugins`
-2. Click the gear icon :gear:, select `Manage Plugin Repositories`, and add the following url:
+1. `Settings | Plugins` nisqata kichay.
+2. Kiruyuq muyuta :gear: ñit'iy, `Manage Plugin Repositories` nisqata akllay, hinaspa kay URLta yapay.
 ```
 https://plugins.jetbrains.com/plugins/eap/ideavim
 ```
 
-See [the changelog](CHANGES.md) for the list of unreleased features.
+Manaraq lluqsimuq musuq ruraykunata riqsinaykipaq [hukchasqakunata](CHANGES.md) qhaway.
 
-It is important to distinguish EAP builds from traditional pre-release software.
-Please note that the quality of EAP versions may at times be way below even
-usual beta standards.
+EAPpa rikch'ayninkunataqa lluqsichinankupaq ñawpaqta mallinapaq qusqanku wak programakunamanta
+sapaqchaymi allin. Yuyariy, wakin kutipiqa EAP rikch'aykuna
+beta nisqakunamantapas aswan achka pantayniyuqmi kanman.
 
-You can always leave your feedback with:
-* [@IdeaVim](https://twitter.com/ideavim) in Twitter
-* [Bug tracker](https://youtrack.jetbrains.com/issues/VIM)
+Munasqayki pachapi yuyayniykita kaykunapi willawayku.
+* Twitterpi [@IdeaVim](https://twitter.com/ideavim)
+* [Pantaykunata willanaykipaq](https://youtrack.jetbrains.com/issues/VIM)
 
 
-Summary of Supported Vim Features
+Vimwan ima ruway atisqaykimanta pisillapi
 ---------------------------------
 
-Here are some examples of supported vim features and commands:
+Kaykunam IdeaVimpi llamk'aq Vimpa wakin rurayninkuna, kamachiyninkunapas.
 
-* Normal / insert / visual / select / etc. modes
-* Motion / deletion / change / window / etc. commands
-* Key mappings
-* Marks / Macros / Digraphs / Registers
-* Some [set commands](https://github.com/JetBrains/ideavim/wiki/set-commands)
-* Full Vim regexps for search and search/replace
-* Vim web help
-* `~/.ideavimrc` configuration file
-* Vim script, including some [builtin functions](vimscript-info/FUNCTIONS_INFO.MD)
-* IdeaVim plugins
+* Llamk'ay ñankuna (normal, qillqa yaykuchiy, rikuchiy, akllay, hukkunapas)
+* Kuyunapaq, pichanapaq, hukchanapaq, t'uqukunawan llamk'anapaq kamachiykuna, hukkunapas
+* Ñit'inakunata kamachiykunaman t'inkiy
+* Unanchakuna, macrokuna, iskay ñit'inawan qillqasqa sanampakuna, registrokuna
+* Wakin [set kamachiykuna](https://github.com/JetBrains/ideavim/wiki/set-commands)
+* Maskanapaq, maskaspa rantichinapaqpas Vimpa llapa expresiones regulares nisqankuna
+* Internetpi Vimpa yanapaynin
+* Allichanapaq `~/.ideavimrc` khipu
+* Vim Script, wakin [ukhunpiña kaq funcionkunawan](vimscript-info/FUNCTIONS_INFO.MD)
+* IdeaVimpa yapanankuna
 
-See also:
+Kaytapas qhaway.
 
-* [Top feature requests and bugs](https://youtrack.jetbrains.com/issues/VIM?q=%23Unresolved+sort+by%3A+votes)
+* [Aswan achka runakunaq mañakusqanku musuq ruraykuna, allichanapaq pantaykunapas](https://youtrack.jetbrains.com/issues/VIM?q=%23Unresolved+sort+by%3A+votes)
 
-Files
+Khipukuna
 -----
 
 * `~/.ideavimrc`
-    * Your IdeaVim-specific Vim initialization commands
-    
+    * IdeaVimllapaq Vim qallariy kamachiykuna
+
 <details>
-<summary><strong>Example</strong> (click to see)</summary>
+<summary><strong>Qhawachina</strong> (rikunaykipaq ñit'iy)</summary>
 
 ```vim
-""" Map leader to space ---------------------
+""" Ch'usaq ñit'inata leader hina churay ---
 let mapleader=" "
 
-""" Plugins  --------------------------------
+""" Yapanakuna -----------------------------
 set surround
 set multiple-cursors
 set commentary
@@ -118,21 +120,21 @@ set easymotion
 set textobj-entire
 set ReplaceWithRegister
 
-""" Plugin settings -------------------------
+""" Yapanakunata allichay ------------------
 let g:argtextobj_pairs="[:],(:),<:>"
 
-""" Common settings -------------------------
+""" Llapanpaq allichay ---------------------
 set showmode
 set so=5
 set incsearch
 set nu
 
-""" Idea specific settings ------------------
+""" IDEAllapaq allichay --------------------
 set ideajoin
 set ideastatusicon=gray
 set idearefactormode=keep
 
-""" Mappings --------------------------------
+""" Ñit'ina t'inkiykuna --------------------
 map <leader>f <Plug>(easymotion-s)
 map <leader>e <Plug>(easymotion-f)
 
@@ -152,249 +154,248 @@ map <leader>o <Action>(FileStructurePopup)
 </details>
 
 <details>
-<summary><strong>Suggested options</strong> (click to see)</summary>
+<summary><strong>Akllanaykipaq yuyaychasqayku</strong> (rikunaykipaq ñit'iy)</summary>
 
-Here is also a list of the suggested options from [defaults.vim](https://github.com/vim/vim/blob/master/runtime/defaults.vim)
+[defaults.vim](https://github.com/vim/vim/blob/master/runtime/defaults.vim) khipumantapas kaykunata akllanaykita yuyaychayku.
 
 ```vim
-" Show a few lines of context around the cursor. Note that this makes the
-" text scroll if you mouse-click near the start or end of the window.
+" Cursorpa muyuriqninpi wakin siq'ikunata rikuchiy. T'uquq qallariyninpa
+" utaq tukukuyninpa qayllanpi mauswan ñit'iptiykiqa qillqan kuyunqa.
 set scrolloff=5
 
-" Do incremental searching.
+" Qillqachkaspa maskay.
 set incsearch
 
-" Don't use Ex mode, use Q for formatting.
+" Ex ñanta ama llamk'achiychu. Qillqata allichanaykipaq Q ñit'iy.
 map Q gq
 ```
 </details>
 
 
-You can read your `~/.vimrc` file from `~/.ideavimrc` with this command:
+Kay kamachiywan `~/.ideavimrc` khipumanta `~/.vimrc` khipuykita ñawiriy atinki.
 
     source ~/.vimrc
 
-Also note that if you have overridden the `user.home` JVM option, this
-will affect where IdeaVim looks for your `.ideavimrc` file. For example, if you
-have `-Duser.home=/my/alternate/home` then IdeaVim will source
-`/my/alternate/home/.ideavimrc` instead of `~/.ideavimrc`.
+JVMpa `user.home` akllananta hukchaspaqa, maypichus IdeaVim `.ideavimrc` khipuykita
+maskan chaytapas hukchanki. Kay hina, `-Duser.home=/my/alternate/home` nisqata
+churaptiykiqa, IdeaVimqa `~/.ideavimrc` khipuq rantinpi
+`/my/alternate/home/.ideavimrc` khiputa ñawirispa kamachiyninkunata ruran.
 
-Alternatively, you can set up initialization commands using [XDG](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) standard.
-Put your settings to `$XDG_CONFIG_HOME/ideavim/ideavimrc` file.
+[XDG](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) kamachiyta qatispapas qallariy kamachiykunata churay atinki.
+Allichasqaykikunata `$XDG_CONFIG_HOME/ideavim/ideavimrc` khipupi waqaychay.
 
-You can also set a custom path for your `.ideavimrc` file using the
-`IDEA_VIM_CUSTOM_VIMRC` environment variable. If set, IdeaVim will use this path
-instead of the default locations.
+`IDEA_VIM_CUSTOM_VIMRC` nisqa muyuriq variablewanpas `.ideavimrc` khipuykiman
+ñanta kikiyki akllay atinki. Chayna kaptinqa IdeaVimqa sapa kuti maskanan
+chiqaskunap rantinpi chay ñanta qatin.
 
 
-IdeaVim Plugins
+IdeaVimpa yapanankuna
 --------------------
 
-See [doc/IdeaVim Plugins.md](https://github.com/JetBrains/ideavim/wiki/IdeaVim-Plugins)
+[doc/IdeaVim Plugins.md](https://github.com/JetBrains/ideavim/wiki/IdeaVim-Plugins) nisqata qhaway.
 
-Executing IDE Actions
+IDEpa rurayninkunata llamk'achiy
 ---------------------
 
-IdeaVim adds various commands for listing and executing arbitrary IDE actions as
-Ex commands or via `:map` command mappings:
+IdeaVimqa IDEpa mayqin ruraynintapas yupachanapaq, llamk'achinapaqpas kamachiykunata yapan.
+Ex kamachiykunata hina utaq `:map` nisqawan ñit'inakunaman t'inkispa llamk'achiy atinki.
 
-### Executing actions:
+### Ruraykunata llamk'achiy
 * `<Action>({action_id})`
-    * For the mappings you can use a special `<Action>` keyword. Don't forget the parentheses.
-    * E.g. `map gh <Action>(ShowErrorDescription)`  <- execute hover on `gh`.
-    * :warning: Mappings to `<Action>` don't work with `noremap`. 
-      If you know the case when it's needed, please [let us know](https://github.com/JetBrains/ideavim#contact-maintainers).
+    * Ñit'inakunata t'inkinaykipaq `<Action>` nisqa simita llamk'achiy atinki. Ama paréntesiskunata qunqaychu.
+    * Kay hina, `map gh <Action>(ShowErrorDescription)` nisqawan `gh` ñit'ispa pantaymanta willakuyta rikunki.
+    * :warning: `<Action>` nisqaman t'inkiykunaqa `noremap` nisqawan mana llamk'anchu.
+      Mayk'aqchus chayta munanki chayqa [willawayku](https://github.com/JetBrains/ideavim#contact-maintainers).
 * `:action {action_id}`
-    * Execute an action by `{action_id}`. Works from Ex command line.
-    * Please don't use `:action` in mappings. Use `<Action>` instead.
+    * `{action_id}` nisqawan rurayta llamk'achiy. Ex kamachiy siq'imanta llamk'an.
+    * Ñit'inakunata t'inkispaqa ama `:action` nisqata llamk'achiychu. `<Action>` nisqata llamk'achiy.
 
-### Finding action IDs:
+### Ruraykunaq IDninkunata maskay
 
-* IJ provides `IdeaVim: track action IDs` command to show the id of the executed actions.
-  This command can be found in "Search everywhere" (double `shift`).
+* IJpi `IdeaVim: track action IDs` kamachiyqa llamk'achisqa ruraykunaq IDninkunata rikuchin.
+  "Search everywhere" nisqapi tariwaq (`shift` iskay kuti ñit'iy).
 
     <details>
-        <summary><strong>"Track action IDs" Details</strong> (click to see)</summary>
+        <summary><strong>"Track action IDs" nisqamanta</strong> (rikunaykipaq ñit'iy)</summary>
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/readme/track_action_dark.gif">
-            <img src="assets/readme/track_action_light.gif" alt="track action ids"/>
+        <img src="assets/readme/track_action_light.gif" alt="Ruraykunaq IDninkunata qatiy"/>
         </picture>
     </details>
 
 
 * `:actionlist [pattern]`
-    * Find IDE actions by id or keymap pattern (E.g. `:actionlist extract`, `:actionlist <C-D`)
+    * IDEpa rurayninkunata IDman hina utaq ñit'ina t'inkiykunaman hina maskay (kay hina, `:actionlist extract`, `:actionlist <C-D`).
 
-##### Examples:
+##### Qhawachinakuna
 
 ```vim
-" Map \r to the Reformat Code action
+" \r nisqata Reformat Code rurayman t'inkiy
 :map \r <Action>(ReformatCode)
 
-" Map <leader>d to start debug
+" Pantay maskayta qallarinapaq <leader>d nisqata t'inkiy
 :map <leader>d <Action>(Debug)
 
-" Map \b to toggle the breakpoint on the current line
+" Kunan siq'ipi sayana unancha churanapaq utaq qichunapaq \b nisqata t'inkiy
 :map \b <Action>(ToggleLineBreakpoint)
 ```
 
-##### Some popular actions:
+##### Sapa kuti llamk'achisqa wakin ruraykuna
 
 ```
-ShowHoverInfo - Quick Documentation and Error Description
-QuickImplementations - Quick Definition
+ShowHoverInfo - Utqaylla yanapakuyta, pantaymanta willakuytapas rikuchin
+QuickImplementations - Imayna sut'inchasqa kasqanta utqaylla rikuchin
 ```
 
 Autocmd
 ----------
 
-IdeaVim supports Vim’s `:autocmd` for running commands on editor events, including
-`InsertEnter`/`InsertLeave`, buffer events (`BufEnter`, `BufLeave`, `BufRead`,
-`BufNewFile`, `BufWritePre`, `BufWritePost`), window events (`WinEnter`, `WinLeave`),
-focus events (`FocusGained`, `FocusLost`), and `FileType`. Full glob patterns
-(`*`, `**`, `?`, `[abc]`, `{a,b}`) and augroups are supported.
+Qillqana ukhupi imapas kaptin kamachiykuna kikinmanta rurakunankupaq IdeaVimpi Vimpa `:autocmd` nisqanta llamk'achiy atinki.
+Kaykunawan llamk'an, `InsertEnter`/`InsertLeave`, bufferpi kaqkuna (`BufEnter`, `BufLeave`, `BufRead`,
+`BufNewFile`, `BufWritePre`, `BufWritePost`), t'uqupi kaqkuna (`WinEnter`, `WinLeave`),
+focota chaskiy utaq chinkachiy (`FocusGained`, `FocusLost`), hinallataq `FileType`. Llapa glob rikch'anakunatapas
+(`*`, `**`, `?`, `[abc]`, `{a,b}`) augroup huñukunatapas llamk'achiy atinki.
 
 ```vim
 autocmd BufWritePre *.py echo "saving python"
 autocmd FileType python setlocal shiftwidth=4
 ```
 
-See [doc/autocmd.md](doc/autocmd.md) for the full event reference, firing order, and notes on IntelliJ-specific
-differences.
+Llapa susidiykunamanta, mayqinkunachus ñawpaqta susidin chaymanta, IntelliJpi ima sapaq kasqanmanta yachanaykipaq
+[doc/autocmd.md](doc/autocmd.md) nisqata ñawiriy.
 
 
 Vim Script
 ------------
 
-IdeaVim can execute custom scripts that are written with Vim Script.
-At the moment we support all language features, but not all of the built-in functions and options are supported.
+IdeaVimqa Vim Script simipi kikiyki qillqasqayki scriptkunata llamk'achiyta atin.
+Kunanqa chay simiq llapa rurayninkunam llamk'an. Ichaqa wakin ukhupiña kaq funcionkuna, akllanakunapas manaraqmi llamk'ankuchu.
 
-Additionally, you may be interested in the
-[Vim Script Discussion](https://github.com/JetBrains/ideavim/discussions/357).
+Ichapas kay
+[Vim Scriptmanta rimanakuypi](https://github.com/JetBrains/ideavim/discussions/357) yanapayta tariwaq.
 
 
-### IDE specific options
+### IDEllapaq akllanakuna
 
-You can evaluate the `has('ide')` function call and get `1` if it was called with IdeaVim or `0` if the function was called from Vim/NeoVim.  
-The option `&ide` contains the name and edition of your IDE, for example, "IntelliJ IDEA Ultimate Edition".  
-To see its value for the current IDE you are using, execute the `:echo &ide` command.  
-To write an IDE-specific configuration, use Vim's regexp match operators `=~?` (case-insensitive) / `=~#`  (case-sensitive)
+`has('ide')` funcionta waqyaptiykiqa IdeaVimpi `1` kutichin, Vim/NeoVimpiñataq `0` kutichin.
+`&ide` akllanapiqa IDEykiq sutin, edicionninpas kachkan, kay hina, "IntelliJ IDEA Ultimate Edition".
+Kunan llamk'achisqayki IDEpa chay chaninta yachanaykipaq `:echo &ide` kamachiyta ruray.
+Sapa IDEpaq allichanaykipaq Vimpa regexp tupachiqninkunata llamk'achiy, `=~?` (hatun huch'uy sanampakunata mana sapaqchaspa) utaq `=~#` (sapaqchaspa).
 
-**Example config:**
+**Imayna allichanaykipaq qhawachina**
 
 ```vim
-" options and mappings that are supported by both Vim and IdeaVim
+" Vimpipas IdeaVimpipas llamk'aq akllanakuna, ñit'ina t'inkiykunapas
 set nu
 set relativenumber
 
 if has('ide')
-  " mappings and options that exist only in IdeaVim
+  " IdeaVimllapi kaq ñit'ina t'inkiykuna, akllanakunapas
   map <leader>f <Action>(GotoFile)
   map <leader>g <Action>(FindInPath)
   map <leader>b <Action>(Switcher)
 
   if &ide =~? 'intellij idea'
     if &ide =~? 'community'
-      " some mappings and options for IntelliJ IDEA Community Edition
+      " IntelliJ IDEA Community Edition nisqapaq wakin ñit'ina t'inkiykuna, akllanakunapas
     elseif &ide =~? 'ultimate'
-      " some mappings and options for IntelliJ IDEA Ultimate Edition
+      " IntelliJ IDEA Ultimate Edition nisqapaq wakin ñit'ina t'inkiykuna, akllanakunapas
     endif
   elseif &ide =~? 'pycharm'
-    " PyCharm specific mappings and options
+    " PyCharmllapaq ñit'ina t'inkiykuna, akllanakunapas
   endif
 else
-  " some mappings for Vim/Neovim
+  " Vim/Neovimpaq wakin ñit'ina t'inkiykuna
   nnoremap <leader>f <cmd>Telescope find_files<cr>
 endif
 ```
 
-:gem: Contributing
+:gem: Yanapakuy
 ------------
 
-The power of contributing drives IdeaVim :muscle:. Even small contributions matter!
+Llapaq yanapayninwanmi IdeaVim ñawpaqman purin :muscle:. Huch'uy yanapaypas ancha chaninniyuqmi!
 
-See the contribution guide in [CONTRIBUTING.md](CONTRIBUTING.md) to start bringing your value to the project.
+Ñuqaykuwan llamk'ayta qallarinaykipaq [CONTRIBUTING.md](CONTRIBUTING.md) khipupi yanapakuy pusayta ñawiriy.
 
-😎 In 2025, we launched a rewards program. See the guide for details.
+😎 2025 watapi yanapakuqkunaman premio quyta qallarirqayku. Aswanta yachanaykipaq chay pusayta ñawiriy.
 
-Authors
+Ruraqkuna
 -------
 
-See [AUTHORS.md](AUTHORS.md)
-for a list of authors and contributors.
+[AUTHORS.md](AUTHORS.md) khipupi
+ruraqkunaq, yanapakuqkunaq sutinkunata tariwaq.
 
-IdeaVim tips and tricks
+IdeaVimwan aswan allin llamk'anaykipaq yuyaychaykuna
 -------
 
-- Use the power of IJ and Vim:
-    - `set ideajoin` to enable join via the IDE. See the [examples](https://jb.gg/f9zji9).
-    - Make sure `ideaput` is enabled for `clipboard` to enable native IJ insertion in Vim.
-    - Sync IJ bookmarks and IdeaVim global marks: `set ideamarks` (works for marks with capital letters only)
-    - Check out more [ex commands](https://github.com/JetBrains/ideavim/wiki/set-commands).
+- IJpa Vimpa atiyninkunata kuska llamk'achiy.
+    - IDEwan siq'ikunata huñunaykipaq `set ideajoin` nisqata churay. [Qhawachinakunata](https://jb.gg/f9zji9) qhaway.
+    - Vimpi IJpa kikin k'askachinanta llamk'achinaykipaq `clipboard` nisqapi `ideaput` llamk'achkanchu chayta qhaway.
+    - IJpa p'anqa unanchankunata IdeaVimpa llapanpaq unanchankunawan tupachinaykipaq `set ideamarks` nisqata churay (hatun sanampayuq unanchakunallawan llamk'an).
+    - Wak [Ex kamachiykunatapas](https://github.com/JetBrains/ideavim/wiki/set-commands) qhaway.
 
-- Use your vim settings with IdeaVim. Put `source ~/.vimrc` in `~/.ideavimrc`.
-- Control the status bar icon via the [`ideastatusicon` option](https://github.com/JetBrains/ideavim/wiki/set-commands).
-- Not familiar with the default behaviour during a refactoring? See the [`idearefactormode` option](https://github.com/JetBrains/ideavim/wiki/set-commands).
+- Vimpaq allichasqaykita IdeaVimpipas llamk'achiy. `~/.ideavimrc` khipupi `source ~/.vimrc` nisqata churay.
+- Imayna kasqanta rikuchiq siq'ip unanchanta [`ideastatusicon` akllanawan](https://github.com/JetBrains/ideavim/wiki/set-commands) kamachiy.
+- ¿Kodiguta wakmanta allichaptiyki imayna llamk'asqanta manachu riqsinki? [`idearefactormode` akllanata](https://github.com/JetBrains/ideavim/wiki/set-commands) qhaway.
 
-Some facts about Vim
+Vimmanta wakin yachaykuna
 -------
 
-Let’s relax and have some fun now! Here are a few things we've found interesting during development
-and would like to share with you.
+Kunanqa asillata samarisun, kusirikusun! IdeaVimta rurachkaspa wakin musphanapaq kaqkunata tarirqayku.
+Chaykunata qammanpas willayta munayku.
 
-- There are no such commands as `dd`, `yy`, or `cc`. For example, `dd` is not a separate command for deleting the line,
-but a `d` command with a `d` motion.  
-Wait, but there isn't a `d` motion in Vim! That’s right, and that’s why Vim has a dedicated set of commands
-for which it checks whether the 
-[command equals to motion](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L6468)
-and if so, it executes `_` motion instead.  
-`_` is an interesting motion that isn't even documented in vi, and it refers to the current line.
-So, commands like `dd`, `yy`, and similar ones are simply translated to `d_`, `y_`, etc.
-[Here](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L6502)
-is the source of this knowledge.
+- `dd`, `yy`, `cc` nisqa sapaq kamachiykunaqa manam kanchu. Kay hina, `dd` nisqaqa siq'ita pichanapaq
+`d` kamachiyta `d` kuyuywan kuska llamk'achin.
+¡Suyay, Vimpiqa `d` kuyuy mana kanchu! Chaynam. Chayraykum Vimqa wakin kamachiykunapaq
+[kamachiywan kuyuywan kikin kasqanta](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L6468) qhawan.
+Kikin kaptinqa chay kuyuypa rantinpi `_` kuyuyta ruran.
+`_` nisqa kuyuyqa kunan siq'ita rikuchin. Vi yanapakuypipas manam chaymanta qillqasqachu.
+Chaymi `dd`, `yy` hinallataq huk chayna kamachiykuna `d_`, `y_` nisqakunaman tikrakun.
+[Kaypi](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L6502)
+chayta yachachiq kodiguta tariwaq.
 
-- `x`, `D`, and `&` are not separate commands either. They are synonyms of `dl`, `d$`, and `:s\r`, respectively.
-[Here](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L5365)
-is the full list of synonyms.
+- `x`, `D`, `&` nisqakunapas manam sapaq kamachiykunachu. Sapa hukmi, chay siq'illapi, `dl`, `d$`, `:s\r` nisqawan kikillan.
+[Kaypi](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/normal.c#L5365)
+llapa kikillanta ruraq kamachiykunata tariwaq.
 
-- You can read a [post](https://github.com/JetBrains/ideavim/wiki/how-many-modes-does-vim-have) about how modes work in Vim and IdeaVim.
+- Vimpi IdeaVimpipas imayna sapa llamk'ay ñan purisqanmanta [kay qillqata](https://github.com/JetBrains/ideavim/wiki/how-many-modes-does-vim-have) ñawiriy atinki.
 
-- Have you ever used `U` after `dd`? [Don't even try](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/ops.c#L874).
+- ¿Hayk'aqllapas `dd` qhipaman `U` nisqata llamk'achirqankichu? [Ama malliyllatapas malliychu](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/ops.c#L874).
 
-- A lot of variables that refer to visual mode start with two uppercase letters, e.g. `VIsual_active`. [Some examples](https://github.com/vim/vim/blob/master/src/normal.c#L17).
-  As mentioned [here](https://vi.stackexchange.com/a/42885/12441), this was done this way to avoid the clash with X11.
+- Rikuchiy ñanwan t'inkisqa achka variablekuna iskay hatun sanampawan qallarin, kay hina, `VIsual_active`. [Wakin qhawachinakuna](https://github.com/vim/vim/blob/master/src/normal.c#L17).
+  [Kaypi](https://vi.stackexchange.com/a/42885/12441) ninkuhina, X11 nisqawan mana ch'aqwananpaq chaynata rurarqanku.
 
-- Other [strange things](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/ex_docmd.c#L1845) from vi:
-    * ":3"       jumps to line 3
-    * ":3|..."   prints line 3
-    * ":|"       prints current line
+- Vi nisqamanta wak [musphanapaq kaqkuna](https://github.com/vim/vim/blob/759d81549c1340185f0d92524c563bb37697ea88/src/ex_docmd.c#L1845)
+    * ":3"       kimsa ñiqin siq'iman p'itan
+    * ":3|..."   kimsa ñiqin siq'ita rikuchin
+    * ":|"       kunan siq'ita rikuchin
 
-- Vim script doesn't skip white space before comma. `F(a ,b)` => E475.
+- Vim Scriptqa comaq ñawpaqninpi ch'usaq kaqta yupallantaq. `F(a ,b)` => E475.
 
-- Fancy constants for [undolevels](https://vimhelp.org/options.txt.html#%27undolevels%27):
-  > The local value is set to -123456 when the global value is to be used.
+- [undolevels](https://vimhelp.org/options.txt.html#%27undolevels%27) nisqapaq huk musphanapaq yupay
+  > Llapanpaq chaniwan llamk'anapaqqa kayllapaq chanita -123456 nisqamanmi churana.
 
-- Vi (not Vim) is a POSIX standard, and [has a spec](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/vi.html)! Vim is mostly POSIX compliant when Vi compatibility is selected with the `'compatible'` option, but there are still some differences that can be changed with `'copoptions'`. The spec is interesting because it documents the behaviour of different commands in a stricter style than the user documentation, describing the current line and column after the command, for example. [More details can be found by reading `:help posix`](https://vimhelp.org/vi_diff.txt.html#posix).
+- Viqa POSIX kamachiymi, Vimqa manam. ¡Viqa [kikin sut'inchayninniyuqmi](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/vi.html)! `'compatible'` akllanawan Vi hina llamk'ananta akllaptiykiqa Vimqa yaqa llapa POSIX kamachiykunata qatin. Ichaqa wakin sapaq kaqkuna kanraqmi, chaykunata `'copoptions'` nisqawan hukchay atinki. Kay sut'inchayqa llamk'achiqkunapaq qillqamanta aswan chiqapta sapa kamachiy imayna llamk'asqanta willan. Kamachiyta ruraspa mayqin siq'ipi mayqin columnapi cursor qhipasqantapas willanmi. [Aswanta yachanaykipaq `:help posix` nisqata ñawiriy](https://vimhelp.org/vi_diff.txt.html#posix).
 
-- The Vim documentation contains many easter eggs. We encounter them occasionally, but GitHub user mikesmithgh has compiled a substantial collection [here](https://github.com/mikesmithgh/vimpromptu).
-  - In addition to `:call err_teapot()`, which returns `E418: I'm a teapot`, there is also `:call err_teapot(1)`, which returns `E503: Coffee is currently not available`. Naturally, this is also supported in IdeaVim.
+- Vimpa yanapakuq qillqankunapi achka pakasqa asichikuykuna kan. Wakin kutillapi taripuyku. GitHubpi mikesmithgh sutiyuq runataq [kaypi](https://github.com/mikesmithgh/vimpromptu) achkata huñusqa.
+  - `:call err_teapot()` nisqaqa `E418: I'm a teapot` nisqata kutichin, `:call err_teapot(1)` nisqataq `E503: Coffee is currently not available` nisqata kutichin. ¡Imaynan mana, IdeaVimpipas iskayninmi llamk'an!
 
-- Insert mode has all `Ctrl` keys mapped, except `Ctrl-B`. In the documentation, it is marked as **"CTRL-B in Insert
-  mode gone"**. Call `:h i_CTRL-B-gone` in Vim to read why `Ctrl-B` was removed.
+- Qillqa yaykuchiy ñanpiqa `Ctrl-B` nisqallam qispin, llapa wak `Ctrl` ñit'inakunaqa ruraykunaman t'inkisqañam.
+  Yanapakuq qillqapiqa **“Qillqa yaykuchiy ñanpi CTRL-B chinkarun”** ninmi. Imaraykuchus `Ctrl-B` nisqata qichurqanku chayta yachanaykipaq Vimpi `:h i_CTRL-B-gone` nisqata waqyay.
 
-License
+Licencia
 -------
 
-IdeaVim is licensed under the MIT license.
+IdeaVimqa MIT licencianiyuqmi.
 
-Third-party components and licenses are listed in [ThirdPartyLicenses.md](ThirdPartyLicenses.md).
+Wak ruraqkunaq llamk'ayninkunata, licenciankunatapas [ThirdPartyLicenses.md](ThirdPartyLicenses.md) khipupi tariwaq.
 
-All releases before 2.0.0 were licensed under terms of GPL-2.0 or later.
-The last commit before switch to MIT is 05852b07c6090ad40fde7d3cafe0b074604f7ac5.
-You can read more about the license change here: https://github.com/JetBrains/ideavim/discussions/543
+2.0.0 ñawpaqta lluqsiq llapa rikch'aykunaqa GPL-2.0 utaq chaymanta qhipaman lluqsiq licenciaq kamachiyninkunawanmi lluqsirqanku.
+MITman manaraq tikraspa qhipa kaq commitqa 05852b07c6090ad40fde7d3cafe0b074604f7ac5 karqan.
+Licencia tikraymanta aswanta [kaypi](https://github.com/JetBrains/ideavim/discussions/543) ñawiriy atinki.
 
 
-<!-- Badges -->
+<!-- Unanchakuna -->
 [jb-official]: https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub
 [jb-official-svg]: https://jb.gg/badges/official.svg
 
